@@ -69,7 +69,7 @@ export default function About() {
     <div style={styles.container}>
       {/* Hero */}
 
-      <div style={styles.hero}>
+      <div data-aos="zoom-in" style={styles.hero}>
         <h1 style={styles.title}>About FM GLOBAL COLLECTION</h1>
 
         <p style={styles.subtitle}>
@@ -81,7 +81,7 @@ export default function About() {
 
       {/* Mission */}
 
-      <div style={styles.section}>
+      <div data-aos="zoom-in" style={styles.section}>
         <h2 style={styles.sectionTitle}>Our Mission</h2>
 
         <p style={styles.text}>
@@ -97,7 +97,7 @@ export default function About() {
         <h2 style={styles.sectionTitle}>Why Shop With Us?</h2>
 
         <div style={styles.cardGrid}>
-          <div style={styles.card}>
+          <div data-aos="fade-up" style={styles.card}>
             <div style={styles.icon}>🚚</div>
             <h3>Fast Delivery</h3>
             <p style={styles.text}>
@@ -105,7 +105,7 @@ export default function About() {
             </p>
           </div>
 
-          <div style={styles.card}>
+          <div data-aos="fade-up" style={styles.card}>
             <div style={styles.icon}>💯</div>
             <h3>Quality Products</h3>
             <p style={styles.text}>
@@ -114,7 +114,7 @@ export default function About() {
             </p>
           </div>
 
-          <div style={styles.card}>
+          <div data-aos="fade-up" style={styles.card}>
             <div style={styles.icon}>💰</div>
             <h3>Affordable Pricing</h3>
             <p style={styles.text}>
@@ -126,7 +126,7 @@ export default function About() {
 
       {/* Values */}
 
-      <div style={styles.section}>
+      <div data-aos="zoom-in" style={styles.section}>
         <h2 style={styles.sectionTitle}>Our Values</h2>
 
         <p style={styles.text}>

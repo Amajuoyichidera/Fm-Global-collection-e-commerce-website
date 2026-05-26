@@ -6,10 +6,20 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
 import Cart from "./pages/Cart";
+import AOS from "aos";
+import { useEffect } from "react";
+import "aos/dist/aos.css";
 
 import "./App.css";
 
 function App() {
+  useEffect(() => {
+    AOS.init({
+      duration: 800,
+      once: true,
+    });
+  }, []);
+  
   return (
     <BrowserRouter>
       <div className="app">

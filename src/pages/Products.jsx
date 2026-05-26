@@ -5,7 +5,7 @@ export default function Products() {
   return (
     <div style={styles.page}>
       {/* HERO SECTION */}
-      <div style={styles.hero}>
+      <div data-aos="zoom-in" style={styles.hero}>
         <h1 style={styles.title}>Our Products</h1>
 
         <p style={styles.subtitle}>
@@ -37,7 +37,7 @@ export default function Products() {
       </div>
 
       {/* BOTTOM INFO SECTION */}
-      <div style={styles.bottom}>
+      <div data-aos="zoom-in" style={styles.bottom}>
         <h2>🔥 More Products Coming Soon</h2>
         <p>
           We are constantly updating our collection with new arrivals. Stay

@@ -12,7 +12,7 @@ export default function ProductCard({ product }) {
   };
 
   return (
-    <div className="card">
+    <div data-aos="fade-up" className="card">
       <span className="tag">{product.tag}</span>
 
       <SafeImage

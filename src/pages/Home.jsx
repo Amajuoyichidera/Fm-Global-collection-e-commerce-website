@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="home">
       {/* HERO */}
-      <div className="hero">
+      <div data-aos="zoom-in" className="hero">
         <div className="heroBox">
           <h1>FM GLOBAL COLLECTION</h1>
           <p>Premium fashion • Accessories • Lifestyle products</p>
@@ -29,7 +29,7 @@ export default function Home() {
 
         <div className="grid">
           {products.slice(0, 4).map((p) => (
-            <div className="card" key={p.id}>
+            <div data-aos="fade-up" className="card" key={p.id}>
               <span className="tag">{p.tag}</span>
               <img src={p.image} />
               <h3>{p.name}</h3>
@@ -44,10 +44,10 @@ export default function Home() {
         <h2>Why Choose Us?</h2>
 
         <div className="whyGrid">
-          <div>🚚 Fast Delivery</div>
-          <div>💯 Quality Products</div>
-          <div>💰 Affordable Prices</div>
-          <div>📞 Customer Support</div>
+          <div data-aos="fade-up">🚚 Fast Delivery</div>
+          <div data-aos="fade-up">💯 Quality Products</div>
+          <div data-aos="fade-up">💰 Affordable Prices</div>
+          <div data-aos="fade-up">📞 Customer Support</div>
         </div>
       </div>
     </div>

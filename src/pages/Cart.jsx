@@ -5,7 +5,7 @@ import {
   decreaseQty,
   clearCart,
 } from "../features/cart/cartSlice";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function Cart() {
   const items = useSelector((state) => state.cart.items);
@@ -61,19 +61,32 @@ ${orderDetails}
     );
   };
 
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkScreen = () => {
+      setIsMobile(window.innerWidth <= 768);
+    };
+
+    checkScreen();
+    window.addEventListener("resize", checkScreen);
+
+    return () => window.removeEventListener("resize", checkScreen);
+  }, []);
+
   return (
     <div style={styles.container}>
       <h1 style={styles.heading}>🛒 Your Cart</h1>
 
       {items.length === 0 && (
-        <div style={styles.emptyBox}>
+        <div data-aos="zoom-in" style={styles.emptyBox}>
           <h2>Your cart is empty</h2>
           <p>Add products to continue shopping</p>
         </div>
       )}
 
       {items.map((item) => (
-        <div style={styles.card} key={item.id}>
+        <div data-aos="fade-up" style={styles.card} key={item.id}>
           <img src={item.image} alt={item.name} style={styles.image} />
 
           <div style={styles.content}>
@@ -110,7 +123,7 @@ ${orderDetails}
       ))}
 
       {items.length > 0 && (
-        <div style={styles.checkoutCard}>
+        <div data-aos="fade-up" style={styles.checkoutCard}>
           <h2>Order Summary</h2>
 
           <div style={styles.totalBox}>
@@ -159,7 +172,7 @@ ${orderDetails}
 
 const styles = {
   container: {
-    padding: "30px",
+    padding: "20px",
     background: "#f5f7fb",
   },
 
@@ -188,8 +201,8 @@ const styles = {
   },
 
   image: {
-    width: "350px",
-    height: "350px",
+    width: "300px",
+    height: "300px",
     borderRadius: "12px",
     objectFit: "cover",
   },
