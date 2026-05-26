@@ -1,0 +1,397 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6fb;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.content {
+  width: 100%;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 25px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  background: #1e40af;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+.brandName {
+  font-size: 18px;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #1e40af;
+}
+
+.cartLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cartBadge {
+  background: red;
+  color: white;
+
+  min-width: 22px;
+  height: 22px;
+
+  padding: 0 6px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.hero {
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero button {
+  padding: 12px 20px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  margin-top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 20px;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #1e40af;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+.price {
+  font-weight: bold;
+  color: #1e40af;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card button {
+  width: 100%;
+  background: #1e40af;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card h3 {
+  padding-top: 5px;
+}
+
+.card p {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.cartItem {
+  display: flex;
+  gap: 10px;
+  background: white;
+  margin: 10px;
+  padding: 10px;
+}
+
+.qty button {
+  margin: 5px;
+}
+
+.page {
+  padding: 20px;
+}
+
+.footer {
+  background: #0f172a;
+  color: white;
+  margin-top: 50px;
+  padding-top: 40px;
+}
+
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 40px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footerBrand {
+  max-width: 300px;
+}
+
+.logoCircle {
+  background: #1e40af;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footerLinks,
+.footerContact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footerLinks a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.footerLinks a:hover {
+  color: white;
+}
+
+.footerBottom {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: white;
+  text-align: center;
+}
+
+.heroBox {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.heroBtns {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.hero button {
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+}
+
+.hero .outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.why {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.why h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+}
+
+.whyGrid div {
+  background: #f4f6fb;
+  padding: 25px;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.whyGrid div:hover {
+  transform: translateY(-5px);
+  background: #1e40af;
+  color: white;
+}
+
+.hint {
+  background: #fff7cc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.checkoutBox {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .brandName {
+    font-size: 14px;
+  }
+
+  .links {
+    position: absolute;
+    top: 75px;
+    left: 0;
+
+    width: 100%;
+
+    background: white;
+
+    display: none;
+    flex-direction: column;
+
+    padding: 20px;
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .showMenu {
+    display: flex;
+  }
+
+  .footerContainer {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
